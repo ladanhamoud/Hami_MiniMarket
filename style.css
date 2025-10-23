@@ -1,0 +1,526 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: all 0.3s ease;
+}
+
+:root {
+    /* --green: #63E6BE; */
+    --green: #27ae60;
+    --black: #192a56;
+    --light-color: #666;
+    --box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, .1);
+}
+
+/* header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    background-color: white;
+    box-shadow: var(--box-shadow);
+    padding: 0px 40px;
+}
+
+header .logo {
+    display: flex;
+}
+
+header .logo h1 {
+    font-size: 20px;
+    padding-top: 20px;
+    color: var(--green);
+    font-weight: bold;
+}
+
+
+/* header .logo i {
+    font-size: 3em;
+    padding-right: 5px;
+    color: var(--black);
+} */
+
+header .logo img {
+    width: 50px;
+}
+
+header nav a {
+    font-size: 18px;
+    padding: 0px 20px;
+    color: var(--green);
+    padding-top: 20px;
+}
+
+header nav a:first-child {
+    padding: 10px 25px;
+    border-radius: 10px;
+    background-color: var(--green);
+    color: white;
+    font-weight: bold;
+}
+
+header nav a:first-child:hover {
+    letter-spacing: 3px;
+    color: white;
+    text-decoration: none;
+}
+
+
+header .icon i {
+    padding: 10px;
+    background-color: #f1f1f1;
+    border-radius: 50%;
+    font-size: 20px;
+    margin: 0px 5px;
+}
+
+header .icon i:hover {
+    background-color: var(--green);
+    color: white;
+    transform: rotate(360deg);
+}
+
+/* Home */
+
+.Hero {
+    background: url('images/hero.png') center/cover no-repeat;
+    height: 550px;
+}
+
+.Hero .text {
+    text-align: center;
+    padding-top: 200px;
+    background-color: rgb(255, 255, 255, 0.7);
+    border-radius: 10px;
+    width: 400px;
+    height: 250px;
+    margin: auto;
+    position: relative;
+    top: 150px;
+}
+
+.Hero .text h1 {
+    position: relative;
+    bottom: 130px;
+    font-size: 2.5em;
+}
+
+.Hero .text button {
+    background-color: var(--green);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 10px;
+    border: none;
+    position: relative;
+    bottom: 100px;
+    font-size: 1em;
+}
+
+.Hero .text button:hover {
+    background-color: var(--black);
+    letter-spacing: 3px;
+}
+
+/* Products */
+
+.Products {
+    width: 100%;
+    padding: 0px 30px;
+}
+
+.Products h1 {
+    font-size: 2em;
+    text-align: center;
+    padding: 50px 0px;
+    color: #27ae60;
+}
+
+.Products .boxes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 0px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+
+.Products .boxes .box {
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid var(--green);
+    box-shadow: var(--box-shadow);
+    width: 80%;
+    margin: 0 auto;
+}
+
+
+.Products .boxes .box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.Products .boxes .box h3 {
+    padding: 5px 0px;
+    color: #192a56;
+}
+
+.Products .boxes .box h4 {
+    padding: 5px 0px;
+    color: var(--green);
+    font-weight: bold;
+}
+
+.Products .boxes .box button {
+    background-color: var(--green);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 10px;
+    border: none;
+    margin: 10px;
+}
+
+.Products .boxes .box button:hover {
+    background-color: var(--black);
+    letter-spacing: 3px;
+}
+
+.Products .boxes .box:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+}
+
+/* About */
+
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0px 30px;
+}
+
+.about .left {
+    padding: 60px 0px;
+}
+
+.about .left img {
+    width: 500px;
+
+}
+
+.about .right h1 {
+    font-size: 2em;
+    color: var(--green);
+
+}
+
+.about .right p {
+    padding-top: 15px;
+    color: var(--light-color);
+    line-height: 1.5;
+}
+
+.about .right button {
+    background-color: var(--green);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+}
+
+.about .right button:hover {
+    background-color: var(--black);
+    letter-spacing: 3px;
+}
+
+/* Contact */
+
+.contacts {
+    width: 100%;
+    padding: 0px 30px;
+}
+
+.contacts h1 {
+    font-size: 2em;
+    text-align: center;
+    padding-top: 60px;
+    color: #27ae60;
+}
+
+.contact {
+    text-align: center;
+    background-color: #27ae60;
+    border-radius: 10px;
+    width: 450px;
+    height: 400px;
+    position: relative;
+    left: 500px;
+}
+
+.contact input,
+.contact textarea {
+    display: flex;
+    padding: 20px 50px;
+    margin: 50px auto;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(255, 255, 255, 0.7);
+    font-weight: bold;
+}
+
+.contact textarea {
+    padding: 30px 50px;
+
+}
+
+.contact input:first-child {
+    position: relative;
+    top: 10px;
+}
+
+.contact button {
+    background-color: rgb(255, 255, 255, 0.7);
+    color: var(--light-color);
+    padding: 10px 25px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #2e8b57;
+    /* brand color */
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 12px 16px;
+    cursor: pointer;
+    display: none;
+    /* marka hore lama muujinayo */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+#backToTop:hover {
+    background-color: #256b45;
+}
+
+
+
+
+/* footer */
+footer {
+    width: 100%;
+    height: 200px;
+    background-color: var(--light-color);
+    margin-top: 60px;
+    color: white;
+    text-align: center;
+}
+
+footer .links {
+    padding: 30px 0px;
+}
+
+footer .links i {
+    background-color: white;
+    padding: 20px;
+    border-radius: 50%;
+    color: black;
+    margin: 0px 5px;
+}
+
+footer .links i:hover {
+    background-color: var(--green);
+    color: white;
+    transform: rotate(360deg);
+}
+
+footer nav a {
+    padding: 20px;
+    color: white;
+}
+
+footer .copy p {
+    padding-top: 40px;
+}
+
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+/* HAMBURGER ICON HIDDEN BY DEFAULT (DESKTOP) */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--green);
+}
+
+/* --- TABLET RESPONSIVE --- */
+@media (max-width: 1024px) {
+    header {
+        padding: 0px 20px;
+        height: 90px;
+    }
+
+    header nav a {
+        font-size: 16px;
+        padding: 0px 10px;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about .left img {
+        width: 90%;
+    }
+
+    .contact {
+        left: 0;
+        margin: 0 auto;
+    }
+
+    .Products .boxes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* mobile */
+@media (max-width: 768px) {
+    header {
+        position: relative;
+    }
+
+    header nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        box-shadow: var(--box-shadow);
+        text-align: center;
+    }
+
+    header nav a {
+        display: block;
+        padding: 15px 0;
+        border-top: 1px solid #f1f1f1;
+    }
+
+    /* Products mobile grid */
+    .Products .boxes {
+        grid-template-columns: 1fr;
+    }
+
+    .Hero {
+        height: 400px;
+        background-position: center;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .about .left img {
+        width: 100%;
+    }
+
+    .contact {
+        width: 90%;
+        left: 0;
+        margin: 0 auto;
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    footer {
+        height: auto;
+        padding-bottom: 20px;
+    }
+}
+
+
+/* --- HAMBURGER MENU ONLY CSS --- */
+
+/* hide checkbox itself */
+#menu-toggle {
+    display: none;
+}
+
+/* hamburger icon */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--green);
+}
+
+/* nav default hidden on mobile */
+@media (max-width: 768px) {
+    header nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        box-shadow: var(--box-shadow);
+        text-align: center;
+        z-index: 1000;
+    }
+
+    header nav a {
+        display: block;
+        padding: 15px 0;
+        border-top: 1px solid #f1f1f1;
+    }
+
+    header .icon {
+        display: none;
+    }
+
+    .Hero .text {
+        text-align: center;
+        padding-top: 200px;
+        background-color: rgb(255, 255, 255, 0.7);
+        
+        border-radius: 10px;
+        width: 400px;
+        height: 200px;
+        margin: auto;
+        position: relative;
+        bottom: 100px;
+    }
+
+    /* show hamburger icon on mobile */
+    .hamburger {
+        display: block;
+        position: absolute;
+        right: 40px;
+        top: 35px;
+    }
+
+    /* checkbox checked -> show nav */
+    #menu-toggle:checked+.hamburger+nav {
+        display: flex;
+    }
+}
